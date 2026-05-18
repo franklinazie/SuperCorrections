@@ -1,0 +1,7 @@
+# Super Correction runtime deps (same set video-use needs for transcribe/render
+# + the Phase-5 audio/RMS/waveform gate scripts).
+requests
+librosa
+matplotlib
+pillow
+numpy

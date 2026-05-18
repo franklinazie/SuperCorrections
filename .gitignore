@@ -1,0 +1,11 @@
+.venv/
+vendor/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+# user media + working files never get committed
+input/*
+output/*
+work/*
+!**/.gitkeep
